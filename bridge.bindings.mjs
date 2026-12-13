@@ -2,8 +2,7 @@ import { defineBindings } from "@wasm-fmt/bindgen";
 
 export default defineBindings({
 	name: "yamlfmt",
-	wasm: "target/wasm32-unknown-unknown/release/yamlfmt.wasm",
-	wasmFile: "yamlfmt_bg.wasm",
+	wasm: "target/yamlfmt_bg.wasm",
 	adapter: "bindings/yamlfmt_binding.js",
 	types: {
 		main: "bindings/yamlfmt.d.ts",

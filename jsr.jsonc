@@ -7,7 +7,8 @@
 		"./esm": "./yamlfmt_esm.js",
 		"./node": "./yamlfmt_node.js",
 		"./bundler": "./yamlfmt.js",
-		"./web": "./yamlfmt_web.js"
+		"./web": "./yamlfmt_web.js",
+		"./factory": "./yamlfmt_factory.js"
 	},
 	"publish": {
 		"include": [

@@ -23,10 +23,10 @@
 		"formatter"
 	],
 	"dependencies": {
-		"@wasm-fmt/runtime": "0.0.1"
+		"@wasm-fmt/runtime": "0.2.1"
 	},
 	"devDependencies": {
-		"@wasm-fmt/bindgen": "0.0.1"
+		"@wasm-fmt/bindgen": "0.2.1"
 	},
 	"scripts": {
 		"build:bindings": "wasm-fmt-bindgen"
@@ -61,7 +61,12 @@
 			"types": "./yamlfmt_vite.d.ts",
 			"default": "./yamlfmt_vite.js"
 		},
+		"./factory": {
+			"types": "./yamlfmt_factory.d.ts",
+			"default": "./yamlfmt_factory.js"
+		},
 		"./wasm": "./yamlfmt_bg.wasm",
+		"./component": "./yamlfmt.component.wasm",
 		"./package.json": "./package.json",
 		"./*": "./*"
 	},
